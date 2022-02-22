@@ -8,6 +8,8 @@
 > * Release Official White Papers
 > * Drop Investor NFT Collection (rare & unique)
 > * Drop Christmas NFT Collection (rare)
+***
+
 ## 2022 Q1
 ### January
 > * Start NFT Marketplace Development
@@ -28,6 +30,8 @@
 > * AMA
 > * Run Social Media Ads (FB, TikTok, IG)
 > * Drop Metaverse Real Estate Land NFTs (super rare)
+***
+
 ## 2022 Q2
 ### April
 > * Expand NFT Marketplace More NFT Drops
@@ -46,6 +50,8 @@
 > * Coin Market Cap Listing
 > * AMA
 > * Run Ads On Dextools, ShibaSwap, More
+***
+
 ## 2022 Q3
 ### July
 > * Open Beta Game Play To Public
@@ -65,6 +71,8 @@
 > * AMA
 > * Run Ads On Dextools, ShibaSwap, More
 > * 10,000+ Discord Members
+***
+
 ## 2022 Q4
 ### October
 > * Solid Game Play
