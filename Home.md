@@ -14,11 +14,9 @@ The Meta Dynasty is a 3D virtual world full of mysterious Ninjas and dangerous e
 
 ### Okane Coin
 
-Total Supply
-1,000,000,000
+Total Supply: 1,000,000,000
 
-Contract Address
-0xe7541aa266fa18edc1b4cfd766b814ec25d9c937
+Contract Address: 0xe7541aa266fa18edc1b4cfd766b814ec25d9c937
 
 What is the Okane Coin? It's the currency used by all of the Monkey Ninjas in the Meta Dynasty. All players carry their own stash of Okane coins, which can be bought and sold, used to purchase weapons, skins, and other in-game items. We will have a secure swap and transfer system with additional experimental features as time goes on.
 
@@ -26,4 +24,4 @@ What is the Okane Coin? It's the currency used by all of the Monkey Ninjas in th
 
 Play as a Monkey Ninja warrior. Go on quests and missions, solo or with your clan. Create your own custom avatar, craft tools and weapons, fight monsters and dragons, interact with other ninjas, be whoever you want. Just remember the ninja legend: "As you are now, so once was I; as I am now so you will be - Prepare for your future."
 
-Join our communities for all the latest updates!
+### Join our communities for all the latest updates!
