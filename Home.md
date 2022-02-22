@@ -24,6 +24,6 @@ What is the Okane Coin? It's the currency used by all of the Monkey Ninjas in th
 
 ## Get Connected
 
-Play as a Monkey Ninja warrior. Go on quests and missions, solo or with your clan. Create your own custom avatar, craft tools and weapons, fight monsters and dragons, intersct with other ninjas, be whoever you want. Just remember the ninja legend: "As you are now, so once was I; as I am now so you will be - Prepare for your future."
+Play as a Monkey Ninja warrior. Go on quests and missions, solo or with your clan. Create your own custom avatar, craft tools and weapons, fight monsters and dragons, interact with other ninjas, be whoever you want. Just remember the ninja legend: "As you are now, so once was I; as I am now so you will be - Prepare for your future."
 
 Join our communities for all the latest updates!
