@@ -1,0 +1,3 @@
+Welcome to the Monkey Ninja wiki!
+
+Monkey Ninja is a brand new concept in the world of decentralized gaming. It's both action-packed and strategy-driven. It's part collectible NFT, part role play, and part arcade gaming. You are a member of the Monkey Ninja Army, a brigade of troops defending The Meta Dynasty from evil monkeys, dragons, and other characters of the dark forces. With your NFT character and skills you can fight together with your friends to defeat the opposite team in this real time multiplayer game!
