@@ -1,0 +1,1 @@
+![Shadow Monkey](https://monkeyninja.io/static/media/black-01.b9ee6602.png)
